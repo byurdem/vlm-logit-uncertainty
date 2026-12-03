@@ -133,7 +133,7 @@ The notebook then:
 
 ## Environment
 
-The experiments were run on 2 × NVIDIA RTX A5000 (24 GB) with PyTorch 2.5.1 (CUDA 12.1). The models need separate environments because of different dependencies:
+The experiments were run on 2 × NVIDIA RTX A5000 (24 GB) with PyTorch 2.5.1 (CUDA 12.1) (Python 3.10.0). The models need separate environments because of different dependencies:
 
 - LLaVA-Med: `transformers==4.41.0` + LLaVA-Med code
 - PRISM: `transformers==4.53.0`, `timm`, `xformers` (optional)
